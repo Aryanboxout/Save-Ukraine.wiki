@@ -1,6 +1,6 @@
 # Deployment:
 
-## **Deployment Manager- Notes and Setup**
+## **1. Deployment Manager- Notes and Setup**
 1. For my equipment I have decided to go with AWS and successfully created an account
 
 ## **2. Deployment Manager Notes:**
@@ -14,7 +14,7 @@ Options for deployment:
 -Ip address separated by dots, 2^8 is 256 
 -Use Cerbot to secure webpage 
 
-## **2. AWS EC2**
+## **3. AWS EC2**
 Steps:
      1. Choose an Amazon machine 
           -An AMI is a template that contains the software configuration required to launch your instance.
