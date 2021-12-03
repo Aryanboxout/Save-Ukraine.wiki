@@ -18,12 +18,13 @@ Options for deployment:
 Steps:
      1. Choose an Amazon machine 
           -An AMI is a template that contains the software configuration required to launch your instance.
+          
      2: Choose an Instance Type
           -Amazon EC2 provides a wide selection of instance types optimized to fit different use cases. Free Tier Option
      3. Configure Instance Details Stick with default. 
      4. Add Storage Stick with default. 
      5. Add Tags
-          -Tag your Amazon EC2 resources. 
+         -Tag your Amazon EC2 resources. 
      6. Configure Security Group
           -A security group is a set of firewall rules that control the traffic for your instance.
 
