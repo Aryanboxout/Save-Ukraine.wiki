@@ -17,16 +17,18 @@ Options for deployment:
 ## **3. AWS EC2**
 Steps:
      1. Choose an Amazon machine 
-          -An AMI is a template that contains the software configuration required to launch your instance.
-          
+          -An AMI is a template that contains the software configuration required to launch your instance
+          -Pick Ubuntu free tier operating system that uses the Linux kernel          
      2: Choose an Instance Type
-          -Amazon EC2 provides a wide selection of instance types optimized to fit different use cases. Free Tier Option
+          -Amazon EC2 provides a wide selection of instance types optimized to fit different use cases. 
+          -Choose the Free Tier Option
      3. Configure Instance Details Stick with default. 
      4. Add Storage Stick with default. 
      5. Add Tags
          -Tag your Amazon EC2 resources. 
+         - Not required but you could name your volume for future identification
      6. Configure Security Group
           -A security group is a set of firewall rules that control the traffic for your instance.
-
+          -Add rules to allow specific traffic to reach your instance.
      7. Review Instance Launch
 Before leaving ADMIN session on AWS go to EC2 running instances and find your IPV4 address.
